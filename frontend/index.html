@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sentiment Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1> Sentiment Explorer</h1>
+    <p>Analyze product reviews with AI 🔮</p>
+    
+    <textarea id="review" placeholder="✍️ Type your review here..."></textarea>
+    <br>
+    <button onclick="analyzeSentiment()">Analyze 🚀</button>
+    
+    <p id="result"></p>
+    <img id="emoji" src="" alt="" width="80" style="margin-top:15px;display:none;">
+
+    <div class="chart-container">
+      <canvas id="sentimentChart"></canvas>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+review,sentiment
+"This product is amazing, I loved it!",positive
+"Terrible quality, very disappointed.",negative
+"Works fine, nothing special.",neutral
+"Absolutely fantastic! Exceeded my expectations.",positive
+"Not worth the money at all.",negative
+"It's okay, could be better.",neutral
+"Great service and fast delivery.",positive
+"Item was broken when it arrived.",negative
+"Average experience, not too bad.",neutral

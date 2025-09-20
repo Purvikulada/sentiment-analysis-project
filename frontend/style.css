@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url("assets/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #e0e7ff;
+  text-align: center;
+}
+
+.container {
+  background: rgba(15, 15, 40, 0.9);
+  border-radius: 15px;
+  padding: 30px;
+  margin: 80px auto;
+  width: 70%;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.8);
+}
+
+h1 {
+  color: #00f5ff;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #00f5ff, 0 0 20px #6a00f5;
+}
+
+p {
+  color: #b0c4ff;
+}
+
+textarea {
+  width: 70%;
+  height: 100px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  resize: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #6a00f5, #00f5ff);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.6);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.9);
+}
+
+#result {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 20px;
+  text-shadow: 0 0 5px #00f5ff;
+}
+
+.chart-container {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+}
